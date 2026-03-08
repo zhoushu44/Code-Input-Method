@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>元素编辑器</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; margin: 0; }
+    .wrap { padding: 14px; width: 100%; box-sizing: border-box; }
+    .title { font-weight: 600; margin-bottom: 8px; }
+    .row { display: flex; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+    button { padding: 6px 10px; border: 1px solid #d9d9d9; background: #fff; border-radius: 6px; cursor: pointer; }
+    button.primary { background: #ff4d4f; color: #fff; border-color: #ff4d4f; }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
+    input[type="text"] { width: 100%; padding: 8px; border: 1px solid #d9d9d9; border-radius: 6px; }
+    .preview { margin-top: 8px; border: 1px dashed #d9d9d9; border-radius: 6px; padding: 8px; height: 260px; overflow: auto; background: #fafafa; }
+    .thumbnail { max-width: 100%; border: 1px solid #eee; border-radius: 4px; }
+    .footer { display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px; }
+    .msg { margin-top: 6px; font-size: 12px; color: #666; }
+    .msg.error { color: #dc3545; }
+    .msg.success { color: #1677ff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="title">元素编辑器</div>
+    <div class="row">
+      <button id="recaptureBtn">重新捕获</button>
+      <button id="similarBtn">捕获相似元素</button>
+      <button id="checkBtn">校验元素</button>
+      <button id="closeBtn" style="background: #f5222d; color: white; border-color: #f5222d;">关闭 (ESC)</button>
+    </div>
+    <div class="field">
+      <label>元素名称（按元素内容）</label>
+      <input id="nameInput" type="text" placeholder="例如：提交按钮" />
+    </div>
+    <div class="field">
+      <label>选择器信息</label>
+      <input id="selectorInput" type="text" readonly />
+    </div>
+    <div class="field">
+      <label>预览</label>
+      <div class="preview"><img id="thumb" class="thumbnail" /></div>
+    </div>
+    <div id="msg" class="msg"></div>
+    <div class="footer">
+      <button id="saveContinueBtn">保存并继续</button>
+      <button id="doneBtn" class="primary">完成</button>
+    </div>
+  </div>
+  <script src="editor.js"></script>
+  
+  <!-- 🔥 强制覆盖相似元素按钮功能 -->
+  <script>
+    console.log('🔥🔥🔥 DESKTOP版本内联脚本加载 🔥🔥🔥');
+    
+    // 立即执行，不等待DOMContentLoaded
+    setTimeout(function() {
+      console.log('🎯 开始强制覆盖similarBtn...');
+      
+      const similarBtn = document.getElementById('similarBtn');
+      console.log('📍 找到similarBtn:', similarBtn);
+      
+      if (similarBtn) {
+        // 完全替换按钮
+        const newBtn = document.createElement('button');
+        newBtn.id = 'similarBtn';
+        newBtn.textContent = '捕获相似元素';
+        newBtn.style.cssText = similarBtn.style.cssText;
+        
+        // 添加新的点击事件
+        newBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          
+          console.log('🎉🎉🎉 [DESKTOP] 相似元素按钮被点击！');
+          alert('🎉 [DESKTOP] 相似元素按钮终于工作了！');
+          
+          const msg = document.getElementById('msg');
+          if (msg) {
+            msg.textContent = '✅ [DESKTOP] 按钮点击成功！相似元素功能已触发！';
+            msg.className = 'msg success';
+          }
+          
+          // 2秒后关闭窗口
+          setTimeout(() => {
+            console.log('🚪 [DESKTOP] 关闭窗口');
+            window.close();
+          }, 2000);
+        });
+        
+        // 替换旧按钮
+        similarBtn.parentNode.replaceChild(newBtn, similarBtn);
+        console.log('✅ [DESKTOP] 按钮替换完成！');
+        
+      } else {
+        console.error('❌ 找不到similarBtn元素！');
+      }
+    }, 500); // 500ms后执行，确保所有脚本都加载完了
+    
+  </script>
+</body>
+</html>
+

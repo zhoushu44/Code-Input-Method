@@ -1,0 +1,30 @@
+[
+  {
+    "name": "用户名",
+    "direction": "输入",
+    "type": "字符串",
+    "default": "admin",
+    "description": "当前用户名"
+  },
+  {
+    "name": "系统路径",
+    "direction": "输入",
+    "type": "字符串",
+    "default": "C:\\Windows",
+    "description": "系统目录路径"
+  },
+  {
+    "name": "超时时间",
+    "direction": "输入",
+    "type": "整数",
+    "default": "30",
+    "description": "操作超时时间（秒）"
+  },
+  {
+    "name": "全局变量4",
+    "direction": "输出",
+    "type": "字典",
+    "default": "",
+    "description": ""
+  }
+]

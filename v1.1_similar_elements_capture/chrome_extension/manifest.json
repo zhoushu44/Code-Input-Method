@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "元素捕获助手",
+  "version": "1.0",
+  "description": "用于元素高亮和捕获的Chrome插件",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "http://localhost:*/*",
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>", "file:///*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ],
+  "action": {
+    "default_title": "元素捕获助手"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["editor.html", "editor.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

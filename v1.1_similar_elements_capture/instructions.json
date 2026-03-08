@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "title": "for次数循环",
+    "content": "for (var i = {起始数}; i < {结束数}; i+={递增数})\n{\n    console.log(i); \n}",
+    "category": "ai",
+    "variables": [
+      {
+        "name": "起始数",
+        "direction": "输入",
+        "type": "字符串",
+        "default": "",
+        "description": ""
+      },
+      {
+        "name": "结束数",
+        "direction": "输入",
+        "type": "字符串",
+        "default": "",
+        "description": ""
+      },
+      {
+        "name": "递增数",
+        "direction": "输入",
+        "type": "字符串",
+        "default": "",
+        "description": ""
+      }
+    ],
+    "created_at": "2025-09-24T14:41:21.576134",
+    "updated_at": "2025-09-24T15:18:54.524265"
+  },
+  {
+    "id": 2,
+    "title": "While条件循环",
+    "content": "while ({对象1} {关系} {对象2})\n{\n    {对象1} = {对象2} + 1\n}",
+    "category": "ai",
+    "variables": [
+      {
+        "name": "对象1",
+        "direction": "输入",
+        "type": "整数",
+        "default": "",
+        "description": ""
+      },
+      {
+        "name": "对象2",
+        "direction": "输入",
+        "type": "整数",
+        "default": "",
+        "description": ""
+      },
+      {
+        "name": "关系",
+        "direction": "输入",
+        "type": "任意类型",
+        "default": "",
+        "description": ""
+      }
+    ],
+    "created_at": "2025-09-24T15:21:10.428179",
+    "updated_at": "2025-09-24T15:25:12.887562"
+  },
+  {
+    "id": 3,
+    "title": "ForEach列表循环",
+    "content": "const list = {变量1};\n\nfor (let i = 0; i < list.length; i++) {\n    console.log(list[i]); // 输出当前元素\n    console.log(i);       // 输出当前索引\n}",
+    "category": "ai",
+    "variables": [
+      {
+        "name": "列表",
+        "direction": "输入",
+        "type": "列表",
+        "default": "",
+        "description": ""
+      }
+    ],
+    "created_at": "2025-09-24T15:26:29.440427"
+  },
+  {
+    "id": 4,
+    "title": "循环元素",
+    "content": "// 循环所有 class=\"{class元素}\" \ndocument.querySelectorAll('.{class元素}').forEach({class元素} => {\n    1=1+1;\n});",
+    "category": "ai",
+    "variables": [
+      {
+        "name": "class元素",
+        "direction": "输入",
+        "type": "class",
+        "default": "",
+        "description": ""
+      }
+    ],
+    "created_at": "2025-09-24T15:27:27.344644",
+    "updated_at": "2025-09-24T15:28:02.567483"
+  },
+  {
+    "id": 5,
+    "title": "无限循环",
+    "content": "for (;;) {\n    // 无限执行的代码\n    console.log(\"Infinite loop!\");\n}",
+    "category": "ai",
+    "variables": [],
+    "created_at": "2025-09-24T15:28:20.418936"
+  },
+  {
+    "id": 6,
+    "title": "退出循环",
+    "content": "{\n    break;\n}",
+    "category": "ai",
+    "variables": [],
+    "created_at": "2025-09-24T15:28:39.135709"
+  },
+  {
+    "id": 7,
+    "title": "下一循环",
+    "content": "{\n    continue;\n}",
+    "category": "ai",
+    "variables": [],
+    "created_at": "2025-09-24T15:28:50.748484"
+  }
+]

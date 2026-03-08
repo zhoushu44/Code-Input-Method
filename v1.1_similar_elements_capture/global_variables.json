@@ -1,0 +1,23 @@
+[
+  {
+    "name": "22",
+    "direction": "输入",
+    "type": "字符串",
+    "default": "33",
+    "description": ""
+  },
+  {
+    "name": "我",
+    "direction": "输入",
+    "type": "任意类型",
+    "default": "",
+    "description": ""
+  },
+  {
+    "name": "4343",
+    "direction": "输入",
+    "type": "字符串",
+    "default": "",
+    "description": ""
+  }
+]

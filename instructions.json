@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "title": "我希望您充当自定义GPT",
+    "content": "我希望您充当自定义GPT，我将为您提供一个指令或任务，您需要根据我的要求进行回应。",
+    "category": "ai",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 2,
+    "title": "22",
+    "content": "提供页面网站：请详细分析该网站的功能、界面和可复制的web端代码{22}{22}{22}{33}",
+    "category": "web",
+    "created_at": "2025-09-25T14:30:02.547826",
+    "variables": [
+      {
+        "name": "22",
+        "direction": "输入",
+        "type": "字符串",
+        "default": "33",
+        "description": ""
+      }
+    ],
+    "updated_at": "2025-09-25T14:31:22.485774"
+  },
+  {
+    "id": 3,
+    "title": "AI",
+    "content": "你是一个专业的AI助手，请根据用户的需求提供准确、有用的回答。",
+    "category": "ai",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 4,
+    "title": "等候",
+    "content": "请等候，正在处理您的请求...",
+    "category": "default",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 5,
+    "title": "等行元素(web)",
+    "content": "请提供网页中等行元素的详细信息和使用方法",
+    "category": "web",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 6,
+    "title": "等行元素(win)",
+    "content": "请提供Windows应用程序中等行元素的详细信息和使用方法",
+    "category": "automation",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 7,
+    "title": "等待图像",
+    "content": "正在等待图像加载，请稍候...",
+    "category": "media",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 8,
+    "title": "等待文件",
+    "content": "正在等待文件上传/下载完成...",
+    "category": "default",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 9,
+    "title": "等待文件(OCR)",
+    "content": "正在等待OCR识别文件，请保持文件清晰可读...",
+    "category": "analysis",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 10,
+    "title": "等待窗口",
+    "content": "正在等待目标窗口打开...",
+    "category": "automation",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 11,
+    "title": "开启模拟真人操作",
+    "content": "启用模拟真人操作模式，包括随机延迟和自然的鼠标移动",
+    "category": "automation",
+    "created_at": "2025-09-25T14:30:02.547826"
+  },
+  {
+    "id": 12,
+    "title": "结束模拟真人操作",
+    "content": "关闭模拟真人操作模式",
+    "category": "automation",
+    "created_at": "2025-09-25T14:30:02.547826"
+  }
+]
